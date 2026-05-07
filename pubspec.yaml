@@ -36,6 +36,9 @@ dependencies:
   bottom_navy_bar: ^6.1.0
   youtube_player_flutter: ^9.1.3
   flutter_staggered_animations: ^1.1.1
+  shimmer: ^3.0.0
+  flutter_screenutil: ^5.9.3
+  # webview_windows: ^0.4.0
 
 dev_dependencies:
   flutter_test:

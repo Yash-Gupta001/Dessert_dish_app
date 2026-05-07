@@ -4,7 +4,7 @@ import 'package:recipes_ui/core/styles/app_colors.dart';
 import 'package:recipes_ui/core/widgets/adaptive_offset_effect.dart';
 import 'package:recipes_ui/core/widgets/app_bar_leading.dart';
 import 'package:recipes_ui/core/widgets/fade_in_effect.dart';
-import 'package:recipes_ui/features/recipes/models/recipe.dart';
+import 'package:recipes_ui/core/model/recepie.dart';
 import 'package:recipes_ui/features/recipes/views/widgets/recipe_image.dart';
 import 'package:recipes_ui/features/recipes/views/widgets/recipe_image_pattern.dart';
 import 'package:recipes_ui/features/recipes/views/widgets/recipe_page_image_bg.dart';

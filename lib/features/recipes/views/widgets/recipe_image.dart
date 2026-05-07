@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:recipes_ui/core/styles/app_colors.dart';
-import 'package:recipes_ui/features/recipes/models/recipe.dart';
+import 'package:recipes_ui/core/model/recepie.dart';
 
 class RecipeImage extends StatelessWidget {
   const RecipeImage(

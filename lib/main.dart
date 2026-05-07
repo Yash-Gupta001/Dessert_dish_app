@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:recipes_ui/core/styles/app_themes.dart';
-import 'package:recipes_ui/features/recipes/models/recipe.dart';
+import 'package:recipes_ui/core/model/recepie.dart';
 import 'package:recipes_ui/features/recipes/recipes_data.dart';
 import 'package:recipes_ui/features/recipes/views/pages/recipes_page.dart';
 
@@ -39,11 +40,16 @@ class _MyAppState extends State<MyApp> {
   Widget build(BuildContext context) {
     SystemChrome.setSystemUIOverlayStyle(SystemUiOverlayStyle.dark);
 
-    return MaterialApp(
-      title: 'Recipes UI Demo',
-      debugShowCheckedModeBanner: false,
-      theme: AppThemes.main(),
-      home: const RecipesPage(),
+    return ScreenUtilInit(
+      designSize: const Size(375, 812),
+      minTextAdapt: true,
+      splitScreenMode: true,
+      child: MaterialApp(
+        title: 'Recipes UI Demo',
+        debugShowCheckedModeBanner: false,
+        theme: AppThemes.main(),
+        home: const RecipesPage(),
+      ),
     );
   }
 } 

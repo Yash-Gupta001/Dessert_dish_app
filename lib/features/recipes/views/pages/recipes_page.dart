@@ -5,7 +5,7 @@ import 'package:recipes_ui/features/recipes/recipes_data.dart';
 import 'package:recipes_ui/features/recipes/recipes_layout.dart';
 import 'package:recipes_ui/features/recipes/views/widgets/recipe_list_item.dart';
 import 'package:recipes_ui/features/recipes/views/widgets/recipe_list_item_wrapper.dart';
-import 'package:recipes_ui/features/recipes/views/pages/videoplayer.dart';
+import 'package:recipes_ui/features/recipes/views/pages/video_list_page.dart';
 import 'package:bottom_navy_bar/bottom_navy_bar.dart';
 
 class RecipesPage extends StatefulWidget {
@@ -98,7 +98,12 @@ class _RecipesPageState extends State<RecipesPage> {
           ],
         ),
       ),
-      bottomNavigationBar: SafeArea(
+      bottomNavigationBar: _buildBottomNavigation()
+    );
+  }
+
+  Widget _buildBottomNavigation(){
+    return SafeArea(
         child: BottomNavyBar(
           selectedIndex: _selectedIndex,
           onItemSelected: _onItemTapped,
@@ -145,7 +150,6 @@ class _RecipesPageState extends State<RecipesPage> {
             ),
           ],
         ),
-      ),
-    );
+      );
   }
 }

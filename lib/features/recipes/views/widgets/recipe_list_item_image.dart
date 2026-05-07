@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:recipes_ui/features/recipes/models/recipe.dart';
+import 'package:recipes_ui/core/model/recepie.dart';
 import 'package:recipes_ui/features/recipes/recipes_layout.dart';
 import 'package:recipes_ui/features/recipes/views/widgets/recipe_list_item_image_wrapper.dart';
 

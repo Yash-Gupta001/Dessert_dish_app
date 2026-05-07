@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:recipes_ui/core/widgets/animate_in_effect.dart';
 import 'package:recipes_ui/features/instructions/views/widgets/instruction_item.dart';
-import 'package:recipes_ui/features/recipes/models/recipe.dart';
+import 'package:recipes_ui/core/model/recepie.dart';
 
 class InstructionsSection extends StatelessWidget {
   const InstructionsSection(
