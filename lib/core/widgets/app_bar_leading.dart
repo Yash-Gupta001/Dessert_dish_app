@@ -76,7 +76,7 @@ class _AppBarLeadingState extends State<AppBarLeading>
                   padding: const EdgeInsets.symmetric(horizontal: 10),
                   child: Text(
                     widget.text!,
-                    style: Theme.of(context).textTheme.subtitle2!.copyWith(
+                    style: Theme.of(context).textTheme.titleSmall!.copyWith(
                           color:
                               AppColors.textColorFromBackground(widget.bgColor),
                         ),
